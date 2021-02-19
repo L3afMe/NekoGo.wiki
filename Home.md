@@ -1,0 +1,1 @@
+NekoGo is a Discord selfbot written in [Golang](https://golang.org/) with a focus on speed. 
